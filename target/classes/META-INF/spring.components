@@ -1,0 +1,2 @@
+com.lab1.App=org.springframework.stereotype.Component
+com.lab1.GreetingController=org.springframework.stereotype.Component

@@ -1,0 +1,4 @@
+com\lab1\App.class
+META-INF\spring.components
+com\lab1\Greeting.class
+com\lab1\GreetingController.class
